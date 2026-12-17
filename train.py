@@ -1,7 +1,7 @@
 """
 train.py - trains a model that says whether soil conditions are IDEAL for a crop.
 
-Inputs : N, P, K, temperature, moisture, crop (categorical)
+Inputs : temperature, moisture, crop (categorical)
 Output : soil_model.joblib  (pipeline + metadata used by app.py)
 
 Dataset: Kaggle "Crop Recommendation Dataset" -> Crop_recommendation.csv
@@ -22,7 +22,7 @@ from sklearn.preprocessing import OneHotEncoder
 DATA_PATH = "data.csv"
 MODEL_PATH = "soil_model.joblib"
 SEED = 42
-NUM = ["N", "P", "K", "temperature", "moisture"]
+NUM = ["temperature", "moisture"]
 CAT = ["crop"]
 
 # ---------------------------------------------------------------- 1. load
